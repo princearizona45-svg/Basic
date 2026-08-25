@@ -1,0 +1,58 @@
+   /* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;');
+
+/* SIZE MARGIN */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    min-height: 100vh;
+}
+
+:root {
+   --blue-color:
+ }
+
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 1rem 2rem;
+background: red;
+}
+
+.logo {
+ color: whitesmoke;
+ text-decoration: none;
+ font-size: 1rem;
+ font-weight: bolder;
+}
+
+.menu-icon {
+ color: yellow;
+
+}
+
+.navlinks {
+list-style: none;
+display: flex;
+gap: 1.3rem;
+}
+
+.navlinks a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.menu-icon {
+color: #ffffff;
+font-size: 1.7rem;
+cursor: pointer;
+}
+
